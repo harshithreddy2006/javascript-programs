@@ -1,0 +1,22 @@
+let a = 100;
+console.log(typeof a);
+var b = 12.3365;
+console.log(typeof b);
+var pemp = true;
+console.log(typeof pemp);
+var esi = null;
+console.log(typeof esi);
+var emp = ["John", "Doe", "Smith"];
+console.log(typeof emp);
+var cust = { cid: 101, cname: "harshith" };
+console.log(typeof cust);
+var pf;
+console.log(typeof pf);
+//advanced datatypes
+var wiproturnover = BigInt("1234567890123456789012345678901234567890");
+console.log(typeof wiproturnover);
+var pname = Symbol("hp");
+var pname1 = Symbol("hp");
+console.log(typeof pname);
+console.log(typeof pname1);
+console.log(pname === pname1);
